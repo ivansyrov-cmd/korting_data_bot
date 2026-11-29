@@ -1,35 +1,54 @@
 {
-  "old_date": "2026-11-25 21:00:14",
-  "new_date": "2026-11-26 21:00:14",
-  "generated": "2026-11-27 11:38",
-  "changed": [],
-  "added": [
+  "old_date": "2026-11-27 21:00:14",
+  "new_date": "2026-11-28 21:00:15",
+  "generated": "2026-11-29 11:18",
+  "changed": [
     {
       "model": "KNFF 83103 SI GB",
       "name": "Четырехдверный холодильник KNFF 83103 SI GB",
       "category": "Холодильники",
       "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gb/",
-      "fields": []
+      "fields": [
+        {
+          "name": "Ширина (мм)",
+          "old": "84,",
+          "new": "840"
+        }
+      ]
     },
     {
       "model": "KNFF 83103 SI GN",
       "name": "Четырехдверный холодильник KNFF 83103 SI GN",
       "category": "Холодильники",
       "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gn/",
-      "fields": []
+      "fields": [
+        {
+          "name": "Ширина (мм)",
+          "old": "84,",
+          "new": "840"
+        }
+      ]
     },
     {
       "model": "KNFF 83103 SI GW",
       "name": "Четырехдверный холодильник KNFF 83103 SI GW",
       "category": "Холодильники",
       "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gw/",
-      "fields": []
-    },
+      "fields": [
+        {
+          "name": "Ширина (мм)",
+          "old": "84,",
+          "new": "840"
+        }
+      ]
+    }
+  ],
+  "added": [
     {
-      "model": "KNFM 94899 GW",
-      "name": "Четырехдверный холодильник KNFM 94899 GW",
+      "model": "KNFM 104252 SI GN",
+      "name": "Четырехдверный холодильник KNFM 104252 SI GN",
       "category": "Холодильники",
-      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-gw/",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gn/",
       "fields": []
     }
   ],

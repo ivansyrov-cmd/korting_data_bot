@@ -1,18 +1,7 @@
 Изменения ТТХ
-Было: 2026-11-27 21:00:14 → стало: 2026-11-28 21:00:15
-Моделей с изменёнными ТТХ: 3, новых: 1, нет в выгрузке: 0
+Было: 2026-11-28 21:00:15 → стало: 2026-11-29 21:00:14
+Моделей с изменёнными ТТХ: 1, новых: 0, нет в выгрузке: 0
 
-KNFF 83103 SI GB
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gb/
-• Ширина: было 84,, стало 840
-
-KNFF 83103 SI GN
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gn/
-• Ширина: было 84,, стало 840
-
-KNFF 83103 SI GW
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gw/
-• Ширина: было 84,, стало 840
-
-Новые модели в выгрузке:
-• KNFM 104252 SI GN — Холодильники
+KNFM 104252 SI GN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gn/
+• Размеры встраивания (ВхШхГ): появилось 1950х987х649

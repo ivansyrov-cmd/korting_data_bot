@@ -1,35 +1,11 @@
 Изменения ТТХ
-Было: 2026-11-30 21:00:14 → стало: 2026-12-02 21:00:14
-Моделей с изменёнными ТТХ: 6, новых: 6, нет в выгрузке: 0
+Было: 2026-12-03 21:00:15 → стало: 2026-12-04 21:00:13
+Моделей с изменёнными ТТХ: 2, новых: 0, нет в выгрузке: 0
 
-KDF 45678 S
-https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45678-s/
-• Разбрызгивателей: было 2, стало 3
+KHI 60945 DGW
+https://korting.ru/catalog/vytyazhki/polnovstraivaemaya-vytyazhka-khi-60945-dgw/
+• Угольный фильтр: было Угольный фильтр KIT 0289 (приобретается отдельно), стало Угольный фильтр KIT 0288 (приобретается отдельно)
 
-KDI 45488
-https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45488/
-• Разбрызгивателей: было 2, стало 3
-
-KDI 45898 I
-https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45898-i/
-• Разбрызгивателей: было 2, стало 3
-
-KDI 60488
-https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60488/
-• Разбрызгивателей: было 2, стало 3
-
-KMI 830 GW
-https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gw/
-• Цвет ручки двери: было Белый, стало Серебристый
-
-KSI 1785
-https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1785/
-• Мощность замораживания: было 3.5, сейчас нет данных
-
-Новые модели в выгрузке:
-• KHA 36509 N Cylinder — Вытяжки
-• KHA 36509 W Cylinder — Вытяжки
-• KHC 36629 B Cylinder — Вытяжки
-• KHC 36629 Gr Cylinder — Вытяжки
-• KHC 36629 N Cylinder — Вытяжки
-• KHC 36629 W Cylinder — Вытяжки
+OKB 3280 GNM MW
+https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-s-funktsiey-svch-okb-3280-gnm-mw/
+• Аксессуары в комплекте: было Противень глубокий|Противень для выпечки|Решетка для гриля|Решетка хромированная, стало Противень глубокий с внутренней решеткой|Противень стеклянный|Решетка хромированная

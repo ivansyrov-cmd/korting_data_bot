@@ -1,42 +1,14 @@
 {
-  "old_date": "2026-12-06 21:00:16",
-  "new_date": "2026-12-07 21:00:14",
-  "generated": "2026-12-08 13:50",
+  "old_date": "2026-12-08 21:00:15",
+  "new_date": "2026-12-09 21:00:15",
+  "generated": "2026-12-10 17:33",
   "changed": [],
   "added": [
     {
-      "model": "KHP 6890 GN",
-      "name": "Вытяжка с выдвижным экраном KHP 6890 GN",
-      "category": "Вытяжки",
-      "url": "https://korting.ru/catalog/vytyazhki/vytyazhka-s-vydvizhnym-ekranom-khp-6890-gn/",
-      "fields": []
-    },
-    {
-      "model": "KHP 6890 GW",
-      "name": "Вытяжка с выдвижным экраном KHP 6890 GW",
-      "category": "Вытяжки",
-      "url": "https://korting.ru/catalog/vytyazhki/vytyazhka-s-vydvizhnym-ekranom-khp-6890-gw/",
-      "fields": []
-    },
-    {
-      "model": "OKB 1241 GN",
-      "name": "Электрический духовой шкаф OKB 1241 GN",
+      "model": "OKB 8991 ESN",
+      "name": "Электрический духовой шкаф OKB 8991 ESN",
       "category": "Духовые шкафы",
-      "url": "https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-okb-1241-gn/",
-      "fields": []
-    },
-    {
-      "model": "OKB 2701 FGN",
-      "name": "Электрический духовой шкаф OKB 2701 FGN",
-      "category": "Духовые шкафы",
-      "url": "https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-okb-2701-fgn/",
-      "fields": []
-    },
-    {
-      "model": "OKB 53130 CFGN",
-      "name": "Электрический духовой шкаф OKB 53130 CFGN",
-      "category": "Духовые шкафы",
-      "url": "https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-okb-53130-cfgn/",
+      "url": "https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-okb-8991-esn/",
       "fields": []
     }
   ],

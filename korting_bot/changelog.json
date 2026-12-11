@@ -1,16 +1,191 @@
 {
-  "old_date": "2026-12-08 21:00:15",
-  "new_date": "2026-12-09 21:00:15",
-  "generated": "2026-12-10 17:33",
-  "changed": [],
-  "added": [
+  "old_date": "2026-12-09 21:00:15",
+  "new_date": "2026-12-10 21:00:14",
+  "generated": "2026-12-11 18:54",
+  "changed": [
     {
-      "model": "OKB 8991 ESN",
-      "name": "Электрический духовой шкаф OKB 8991 ESN",
-      "category": "Духовые шкафы",
-      "url": "https://korting.ru/catalog/dukhovye-shkafy/elektricheskiy-dukhovoy-shkaf-okb-8991-esn/",
-      "fields": []
+      "model": "HG 3712 CX",
+      "name": "Газовая варочная панель HG 3712 CX",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-3712-cx/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HG 6235 CTN",
+      "name": "Газовая варочная панель HG 6235 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6235-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HG 6235 CTX",
+      "name": "Газовая варочная панель HG 6235 CTX",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6235-ctx/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HG 6302 CTB",
+      "name": "Газовая варочная панель HG 6302 CTB",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6302-ctb/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HG 6302 CTW",
+      "name": "Газовая варочная панель HG 6302 CTW",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6302-ctw/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 3130 CTN",
+      "name": "Газовая стеклянная варочная панель HGG 3130 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-3130-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 4955 CTN",
+      "name": "Газовая стеклянная варочная панель HGG 4955 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-4955-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 6447 ICPTN",
+      "name": "Газовая стеклянная варочная панель HGG 6447 ICPTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6447-icptn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 6766 ICPTN",
+      "name": "Газовая стеклянная варочная панель HGG 6766 ICPTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6766-icptn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 6919 CTN",
+      "name": "Газовая стеклянная варочная панель HGG 6919 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6919-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 6955 CTN",
+      "name": "Газовая стеклянная варочная панель HGG 6955 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6955-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 7447 ICPTN",
+      "name": "Газовая стеклянная варочная панель HGG 7447 ICPTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-7447-icptn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 9766 ICPTN",
+      "name": "Газовая стеклянная варочная панель HGG 9766 ICPTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-9766-icptn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
+    },
+    {
+      "model": "HGG 9955 CTN",
+      "name": "Газовая стеклянная варочная панель HGG 9955 CTN",
+      "category": "Варочные поверхности",
+      "url": "https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-9955-ctn/",
+      "fields": [
+        {
+          "name": "Аксессуары в комплекте",
+          "old": "Адаптер по сжиженный газ|Жиклеры под сжиженный газ",
+          "new": "Адаптер под сжиженный газ|Жиклеры под сжиженный газ"
+        }
+      ]
     }
   ],
+  "added": [],
   "removed": []
 }

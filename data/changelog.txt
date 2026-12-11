@@ -1,6 +1,59 @@
 Изменения ТТХ
-Было: 2026-12-08 21:00:15 → стало: 2026-12-09 21:00:15
-Моделей с изменёнными ТТХ: 0, новых: 1, нет в выгрузке: 0
+Было: 2026-12-09 21:00:15 → стало: 2026-12-10 21:00:14
+Моделей с изменёнными ТТХ: 14, новых: 0, нет в выгрузке: 0
 
-Новые модели в выгрузке:
-• OKB 8991 ESN — Духовые шкафы
+HG 3712 CX
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-3712-cx/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HG 6235 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6235-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HG 6235 CTX
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6235-ctx/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HG 6302 CTB
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6302-ctb/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HG 6302 CTW
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-varochnaya-panel-hg-6302-ctw/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 3130 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-3130-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 4955 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-4955-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 6447 ICPTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6447-icptn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 6766 ICPTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6766-icptn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 6919 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6919-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 6955 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-6955-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 7447 ICPTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-7447-icptn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 9766 ICPTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-9766-icptn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ
+
+HGG 9955 CTN
+https://korting.ru/catalog/varochnye-poverkhnosti/gazovaya-steklyannaya-varochnaya-panel-hgg-9955-ctn/
+• Аксессуары в комплекте: было Адаптер по сжиженный газ|Жиклеры под сжиженный газ, стало Адаптер под сжиженный газ|Жиклеры под сжиженный газ

@@ -1,57 +1,23 @@
 {
-  "old_date": "2026-12-15 21:00:15",
-  "new_date": "2026-12-16 21:00:15",
-  "generated": "2026-12-17 09:06",
+  "old_date": "2026-12-17 21:00:15",
+  "new_date": "2026-12-18 21:00:16",
+  "generated": "2026-12-19 08:49",
   "changed": [
     {
-      "model": "KNFM 84177 GB",
-      "name": "Четырехдверный холодильник KNFM 84177 GB",
-      "category": "Холодильники",
-      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gb/",
+      "model": "KAF 8005 X",
+      "name": "Аэрогриль KAF 8005 X",
+      "category": "Аэрогрили",
+      "url": "https://korting.ru/catalog/aerogrili/aerogril-kaf-8005-x/",
       "fields": [
         {
-          "name": "Полка для бутылок",
-          "old": "Да, металл",
-          "new": "Нет"
-        }
-      ]
-    },
-    {
-      "model": "KNFM 84177 GN",
-      "name": "Четырехдверный холодильник KNFM 84177 GN",
-      "category": "Холодильники",
-      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gn/",
-      "fields": [
+          "name": "Объем чаши, л",
+          "old": "6 л",
+          "new": "8"
+        },
         {
-          "name": "Полка для бутылок",
-          "old": "Да, металл",
-          "new": "Нет"
-        }
-      ]
-    },
-    {
-      "model": "KNFM 84177 GW",
-      "name": "Четырехдверный холодильник KNFM 84177 GW",
-      "category": "Холодильники",
-      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gw/",
-      "fields": [
-        {
-          "name": "Полка для бутылок",
-          "old": "Да, металл",
-          "new": "Нет"
-        }
-      ]
-    },
-    {
-      "model": "KNFM 84177 X",
-      "name": "Четырехдверный холодильник KNFM 84177 X",
-      "category": "Холодильники",
-      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-x/",
-      "fields": [
-        {
-          "name": "Полка для бутылок",
-          "old": "Да, металл",
-          "new": "Нет"
+          "name": "Тип нагревательного элемента",
+          "old": "1 тэн",
+          "new": "2 тэна"
         }
       ]
     }

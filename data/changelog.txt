@@ -1,19 +1,8 @@
 Изменения ТТХ
-Было: 2026-12-15 21:00:15 → стало: 2026-12-16 21:00:15
-Моделей с изменёнными ТТХ: 4, новых: 0, нет в выгрузке: 0
+Было: 2026-12-17 21:00:15 → стало: 2026-12-18 21:00:16
+Моделей с изменёнными ТТХ: 1, новых: 0, нет в выгрузке: 0
 
-KNFM 84177 GB
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gb/
-• Полка для бутылок: было Да, металл, стало Нет
-
-KNFM 84177 GN
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gn/
-• Полка для бутылок: было Да, металл, стало Нет
-
-KNFM 84177 GW
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-gw/
-• Полка для бутылок: было Да, металл, стало Нет
-
-KNFM 84177 X
-https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-84177-x/
-• Полка для бутылок: было Да, металл, стало Нет
+KAF 8005 X
+https://korting.ru/catalog/aerogrili/aerogril-kaf-8005-x/
+• Объем чаши, л: было 6 л, стало 8
+• Тип нагревательного элемента: было 1 тэн, стало 2 тэна

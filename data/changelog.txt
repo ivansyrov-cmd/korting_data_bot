@@ -1,8 +1,19 @@
 Изменения ТТХ
-Было: 2026-12-17 21:00:15 → стало: 2026-12-18 21:00:16
-Моделей с изменёнными ТТХ: 1, новых: 0, нет в выгрузке: 0
+Было: 2026-12-23 21:00:16 → стало: 2026-12-24 21:00:15
+Моделей с изменёнными ТТХ: 4, новых: 0, нет в выгрузке: 0
 
-KAF 8005 X
-https://korting.ru/catalog/aerogrili/aerogril-kaf-8005-x/
-• Объем чаши, л: было 6 л, стало 8
-• Тип нагревательного элемента: было 1 тэн, стало 2 тэна
+KSI 17939 CFNFZ
+https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-17939-cfnfz/
+• Полка для бутылок: было Да, металл, стало Да, деревянная
+
+KSI 1935
+https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1935/
+• Полка для бутылок: было Да, металл, стало Да, деревянная
+
+KSI 1947
+https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1947/
+• Полка для бутылок: было Да, металл, стало Да, деревянная
+
+KSI 19699 CFNFZ
+https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-19699-cfnfz/
+• Полка для бутылок: было Да, металл, стало Да, деревянная

@@ -1,23 +1,57 @@
 {
-  "old_date": "2026-12-17 21:00:15",
-  "new_date": "2026-12-18 21:00:16",
-  "generated": "2026-12-19 08:49",
+  "old_date": "2026-12-23 21:00:16",
+  "new_date": "2026-12-24 21:00:15",
+  "generated": "2026-12-25 09:44",
   "changed": [
     {
-      "model": "KAF 8005 X",
-      "name": "Аэрогриль KAF 8005 X",
-      "category": "Аэрогрили",
-      "url": "https://korting.ru/catalog/aerogrili/aerogril-kaf-8005-x/",
+      "model": "KSI 17939 CFNFZ",
+      "name": "Холодильник KSI 17939 CFNFZ",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-17939-cfnfz/",
       "fields": [
         {
-          "name": "Объем чаши, л",
-          "old": "6 л",
-          "new": "8"
-        },
+          "name": "Полка для бутылок",
+          "old": "Да, металл",
+          "new": "Да, деревянная"
+        }
+      ]
+    },
+    {
+      "model": "KSI 1935",
+      "name": "Холодильник KSI 1935",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1935/",
+      "fields": [
         {
-          "name": "Тип нагревательного элемента",
-          "old": "1 тэн",
-          "new": "2 тэна"
+          "name": "Полка для бутылок",
+          "old": "Да, металл",
+          "new": "Да, деревянная"
+        }
+      ]
+    },
+    {
+      "model": "KSI 1947",
+      "name": "Холодильник KSI 1947",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1947/",
+      "fields": [
+        {
+          "name": "Полка для бутылок",
+          "old": "Да, металл",
+          "new": "Да, деревянная"
+        }
+      ]
+    },
+    {
+      "model": "KSI 19699 CFNFZ",
+      "name": "Холодильник KSI 19699 CFNFZ",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-19699-cfnfz/",
+      "fields": [
+        {
+          "name": "Полка для бутылок",
+          "old": "Да, металл",
+          "new": "Да, деревянная"
         }
       ]
     }

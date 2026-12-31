@@ -1,8 +1,694 @@
 Изменения ТТХ
-Было: 2026-12-27 21:00:15 → стало: 2026-12-28 21:00:16
-Моделей с изменёнными ТТХ: 1, новых: 0, нет в выгрузке: 0
+Было: 2026-12-29 21:00:15 → стало: 2026-12-30 21:00:15
+Моделей с изменёнными ТТХ: 157, новых: 1, нет в выгрузке: 0
+
+KACM 2005 Diva
+https://korting.ru/catalog/kofemashiny/kofemashina-kasm-2005-diva/
+• Коллекция: было Дива (Diva), сейчас нет данных
+
+KDCI 4559
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdci-4559/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2015 S
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-2015-s/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2015 W
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-2015-w/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2050 S
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2050-s/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2050 W
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2050-w/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2095 N
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2095-n/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 2095 W
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2095-w/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 26630 GN
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-26630-gn/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 26630 GW
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-26630-gw/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDF 45150
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45150/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 45240
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 45240 N
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240-n/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 45240 S
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240-s/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 45578
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45578/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 45678 S
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45678-s/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDF 60060
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60060/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60150
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60150/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60240
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60240 N
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240-n/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60240 S
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240-s/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60578
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60578/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60578 S
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60578-s/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDF 60678 S
+https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60678-s/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDFM 25358 S
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdfm-25358-s/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDFM 25358 W
+https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdfm-25358-w/
+• Тип посудомоечной машины: было Компактная, сейчас нет данных
+
+KDI 45017
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45017/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45130
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45130/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45140
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45140/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45165
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45165/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45175
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45175/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45214
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45214/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45340
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45340/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 4540
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-4540/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45460 SD
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45460-sd/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45488
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45488/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 4550
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-4550/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45557
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45557/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45570
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45570/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45575
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45575/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45877
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45877/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45898 I
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45898-i/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45977
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45977/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45980
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45980/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
 
 KDI 45984
 https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45984/
-• Дополнительные особенности: было Инверторный мотор|Направляющие для корзин «Easy Glide» для более легкого перемещения корзины|Авто дозирование жидкого моющего средства|Специальная зона для мытья бутылок и стаканов, стало Инверторный мотор|Направляющие для корзин «Easy Glide»|Авто дозирование жидкого моющего средства|Специальная зона для мытья бутылок и стаканов|Автоматическое открывание двери по окончанию программы Dry Plus
-• Дополнительные функции: было Турбо+|Экспресс мойка|Программа Гигиена|Выбор уровня подачи воды, стало Турбо+|Экспресс мойка|Функция дополнительной сушки|Функция двузонной мойки Dual Zone
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 45985
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45985/
+• Тип посудомоечной машины: было Узкая, сейчас нет данных
+
+KDI 60017
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60017/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60110
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60110/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60130
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60130/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60140
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60140/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60165
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60165/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60175
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60175/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60214
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60214/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 6030
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-6030/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60340
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60340/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 6040
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-6040/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60460 SD
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60460-sd/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60488
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60488/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60557
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60557/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60570
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60570/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60575
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60575/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60877
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60877/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60898 I
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60898-i/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60977
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60977/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60980
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60980/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60984
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60984/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KDI 60985
+https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60985/
+• Тип посудомоечной машины: было Полноразмерная, сейчас нет данных
+
+KFP 0201 Diva
+https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0201-diva/
+• Коллекция: было Дива (Diva), сейчас нет данных
+
+KFP 0202 Gourmet
+https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0202-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KFP 0203 W 135
+https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0203-w-135/
+• Коллекция: было 135, сейчас нет данных
+
+KGPA 0403 W Infinity
+https://korting.ru/catalog/grili/gril-kgpa-0403-w-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+
+KHB 0301 Diva
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0301-diva/
+• Коллекция: было Дива (Diva), сейчас нет данных
+
+KHB 0302 Gourmet
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0302-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KHB 0303 W 135
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0303-w-135/
+• Коллекция: было 135, сейчас нет данных
+
+KHB 0304 Infinity
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0304-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+
+KHB 0311 Polar
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0311-polar/
+• Коллекция: было Полар (Polar), сейчас нет данных
+
+KHB 0312 Gourmet
+https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0312-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KKM 0101 M Infinity
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0101-m-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+
+KKM 0102 MB 135
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0102-mb-135/
+• Коллекция: было 135, сейчас нет данных
+
+KKM 0103 Diva
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0103-diva/
+• Коллекция: было Дива (Diva), сейчас нет данных
+
+KKM 0104 Gourmet
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0104-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KKM 0105 Polar
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0105-polar/
+• Коллекция: было Полар (Polar), сейчас нет данных
+
+KKM 0106 Gourmet
+https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0106-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KMG 0601 Infinity
+https://korting.ru/catalog/myasorubki/myasorubka-kmg-0601-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+
+KMI 1082 RC
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-rc/
+• Высота: было 455, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 1082 RI
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-ri/
+• Высота: было 455, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 1082 RN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-rn/
+• Высота: было 455, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 482 RB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rb/
+• Высота: было 455, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 482 RC
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rc/
+• Высота: было 455, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 482 RI
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-ri/
+• Высота: было 455, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 482 RN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rn/
+• Высота: было 455, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 720 RB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-720-rb/
+• Высота: было 390, сейчас нет данных
+• Коллекция: было Калабрия (Calabria), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 720 X
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-720-x/
+• Высота: было 388, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 820 GNBX
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-gnbx/
+• Высота: было 386, сейчас нет данных
+• Коллекция: было Спектрум (Spectrum), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 820 GSCW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-gscw/
+• Высота: было 386, сейчас нет данных
+• Коллекция: было Спектрум (Spectrum), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 820 RB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rb/
+• Высота: было 390, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 820 RGB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rgb/
+• Высота: было 390, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 820 RSI
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rsi/
+• Высота: было 390, сейчас нет данных
+• Коллекция: было Прованс (Provence), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 RGB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-rgb/
+• Высота: было 388, сейчас нет данных
+• Коллекция: было Византия (Byzantium), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 RGW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-rgw/
+• Высота: было 388, сейчас нет данных
+• Коллекция: было Византия (Byzantium), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 TGB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgb/
+• Высота: было 388, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 TGN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgn/
+• Высота: было 388, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 TGW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgw/
+• Высота: было 388, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 825 XN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-xn/
+• Высота: было 388, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 827 GB
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gb/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 827 GN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gn/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 827 GW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gw/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 830 GBXGr
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gbxgr/
+• Высота: было 382, сейчас нет данных
+• Коллекция: было Спектрум (Spectrum), сейчас нет данных
+• Тип открывания дверцы: было Откидная, сейчас нет данных
+
+KMI 830 GN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gn/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Откидная, сейчас нет данных
+
+KMI 830 GNBX
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gnbx/
+• Высота: было 382, сейчас нет данных
+• Коллекция: было Спектрум (Spectrum), сейчас нет данных
+• Тип открывания дверцы: было Откидная, сейчас нет данных
+
+KMI 830 GW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gw/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Откидная, сейчас нет данных
+
+KMI 835 TGN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-835-tgn/
+• Высота: было 388, сейчас нет данных
+• Коллекция: было Кухонный Ассортимент (Kitchen Selection), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 925 CX
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-925-cx/
+• Высота: было 390, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 928 GN
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-928-gn/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 928 GW
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-928-gw/
+• Высота: было 382, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMI 931 GNM
+https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-931-gnm/
+• Высота: было 382, сейчас нет данных
+• Коллекция: было Кухонный Ассортимент (Kitchen Selection), сейчас нет данных
+• Тип открывания дверцы: было Откидная, сейчас нет данных
+
+KMO 720 X
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-720-x/
+• Высота: было 258, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMO 815 RB
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rb/
+• Высота: было 250, сейчас нет данных
+• Коллекция: было Калабрия (Calabria), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMO 815 RN
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rn/
+• Высота: было 250, сейчас нет данных
+• Коллекция: было Калабрия (Calabria), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMO 815 RSI
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rsi/
+• Высота: было 250, сейчас нет данных
+• Коллекция: было Калабрия (Calabria), сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMO 820 GW
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-820-gw/
+• Высота: было 259, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KMO 823 XN
+https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-823-xn/
+• Высота: было 296, сейчас нет данных
+• Тип открывания дверцы: было Боковая, сейчас нет данных
+
+KNFC 64977 SI GN
+https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-gn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFC 64977 SI GW
+https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-gw/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFC 64977 SI X
+https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-x/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 80307 SI GN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-gn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 80307 SI GW
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-gw/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 80307 SI X
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-x/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 83103 SI GB
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gb/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 83103 SI GN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFF 83103 SI GW
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gw/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 104252 SI GN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 104252 SI GW
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gw/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 104252 SI X
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-x/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 94899 GN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-gn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 94899 GW
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-gw/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KNFM 94899 XN
+https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-xn/
+• Установка в нишу без бокового зазора: было Да, сейчас нет данных
+
+KSFI 1997
+https://korting.ru/catalog/morozilnye-kamery/morozilnaya-kamera-ksfi-1997/
+• Коллекция: было Кухонный Ассортимент (Kitchen Selection), сейчас нет данных
+
+KSI 1935
+https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1935/
+• Коллекция: было Кухонный Ассортимент (Kitchen Selection), сейчас нет данных
+
+KTB 0701 Infinity
+https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0701-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+
+KTB 0702 W135
+https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0702-w135/
+• Коллекция: было 135, сейчас нет данных
+
+KTB 0704 Polar
+https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0704-polar/
+• Коллекция: было Полар (Polar), сейчас нет данных
+
+KTB 0705 Gourmet
+https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0705-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+
+KWK 0901 G
+https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0901-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0902 G
+https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0902-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0903 G
+https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0903-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0904 Infinity
+https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0904-infinity/
+• Коллекция: было Бесконечность (Infinity), сейчас нет данных
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0905 Polar
+https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0905-polar/
+• Коллекция: было Полар (Polar), сейчас нет данных
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0906 Gourmet
+https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0906-gourmet/
+• Коллекция: было Гурмэ (Gourmet), сейчас нет данных
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0907 G
+https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0907-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0908 G
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0908-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0909 G
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0909-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0910 G
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0910-g/
+• Объем: было 1.2, сейчас нет данных
+
+KWK 0911 G
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0911-g/
+• Объем: было 1.5, сейчас нет данных
+
+KWK 0912 G
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0912-g/
+• Объем: было 1.7, сейчас нет данных
+
+KWK 0913 S
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0913-s/
+• Объем: было 1.5, сейчас нет данных
+
+KWK 0915 S
+https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0915-s/
+• Объем: было 1.7, сейчас нет данных
+
+Новые модели в выгрузке:
+• DSK 255 — Аксессуары

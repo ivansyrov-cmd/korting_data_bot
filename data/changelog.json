@@ -1,8 +1,580 @@
 {
-  "old_date": "2026-12-27 21:00:15",
-  "new_date": "2026-12-28 21:00:16",
-  "generated": "2026-12-29 10:18",
+  "old_date": "2026-12-29 21:00:15",
+  "new_date": "2026-12-30 21:00:15",
+  "generated": "2026-12-31 10:02",
   "changed": [
+    {
+      "model": "KACM 2005 Diva",
+      "name": "Кофемашина KACM 2005 Diva",
+      "category": "Кофемашины",
+      "url": "https://korting.ru/catalog/kofemashiny/kofemashina-kasm-2005-diva/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Дива (Diva)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDCI 4559",
+      "name": "Компактная посудомоечная машина KDCI 4559",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdci-4559/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2015 S",
+      "name": "Компактная посудомоечная машина KDF 2015 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-2015-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2015 W",
+      "name": "Компактная посудомоечная машина KDF 2015 W",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-2015-w/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2050 S",
+      "name": "Компактная посудомоечная машина KDF 2050 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2050-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2050 W",
+      "name": "Компактная посудомоечная машина KDF 2050 W",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2050-w/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2095 N",
+      "name": "Компактная посудомоечная машина KDF 2095 N",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2095-n/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 2095 W",
+      "name": "Компактная посудомоечная машина KDF 2095 W",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnye-mashina-kdf-2095-w/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 26630 GN",
+      "name": "Компактная посудомоечная машина KDF 26630 GN",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-26630-gn/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 26630 GW",
+      "name": "Компактная посудомоечная машина KDF 26630 GW",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdf-26630-gw/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45150",
+      "name": "Отдельностоящая посудомоечная машина KDF 45150",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45150/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45240",
+      "name": "Отдельностоящая посудомоечная машина KDF 45240",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45240 N",
+      "name": "Отдельностоящая посудомоечная машина KDF 45240 N",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240-n/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45240 S",
+      "name": "Отдельностоящая посудомоечная машина KDF 45240 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45240-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45578",
+      "name": "Отдельностоящая посудомоечная машина KDF 45578",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45578/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 45678 S",
+      "name": "Отдельностоящая посудомоечная машина KDF 45678 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-45678-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60060",
+      "name": "Отдельностоящая посудомоечная машина KDF 60060",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60060/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60150",
+      "name": "Отдельностоящая посудомоечная машина KDF 60150",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60150/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60240",
+      "name": "Отдельностоящая посудомоечная машина KDF 60240",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60240 N",
+      "name": "Отдельностоящая посудомоечная машина KDF 60240 N",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240-n/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60240 S",
+      "name": "Отдельностоящая посудомоечная машина KDF 60240 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60240-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60578",
+      "name": "Отдельностоящая посудомоечная машина KDF 60578",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60578/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60578 S",
+      "name": "Отдельностоящая посудомоечная машина KDF 60578 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60578-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDF 60678 S",
+      "name": "Отдельностоящая посудомоечная машина KDF 60678 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/otdelnostoyashchaya-posudomoechnaya-mashina-kdf-60678-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDFM 25358 S",
+      "name": "Компактная посудомоечная машина KDFM 25358 S",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdfm-25358-s/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDFM 25358 W",
+      "name": "Компактная посудомоечная машина KDFM 25358 W",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/kompaktnaya-posudomoechnaya-mashina-kdfm-25358-w/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Компактная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45017",
+      "name": "Посудомоечная машина KDI 45017",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45017/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45130",
+      "name": "Посудомоечная машина KDI 45130",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45130/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45140",
+      "name": "Посудомоечная машина KDI 45140",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45140/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45165",
+      "name": "Посудомоечная машина KDI 45165",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45165/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45175",
+      "name": "Посудомоечная машина KDI 45175",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45175/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45214",
+      "name": "Посудомоечная машина KDI 45214",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45214/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45340",
+      "name": "Посудомоечная машина KDI 45340",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45340/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 4540",
+      "name": "Посудомоечная машина KDI 4540",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-4540/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45460 SD",
+      "name": "Посудомоечная машина KDI 45460 SD",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45460-sd/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45488",
+      "name": "Посудомоечная машина KDI 45488",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45488/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 4550",
+      "name": "Посудомоечная машина KDI 4550",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-4550/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45557",
+      "name": "Посудомоечная машина KDI 45557",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45557/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45570",
+      "name": "Посудомоечная машина KDI 45570",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45570/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45575",
+      "name": "Посудомоечная машина KDI 45575",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45575/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45877",
+      "name": "Посудомоечная машина KDI 45877",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45877/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45898 I",
+      "name": "Посудомоечная машина KDI 45898 I",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45898-i/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45977",
+      "name": "Посудомоечная машина KDI 45977",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45977/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45980",
+      "name": "Посудомоечная машина KDI 45980",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45980/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
     {
       "model": "KDI 45984",
       "name": "Посудомоечная машина KDI 45984",
@@ -10,18 +582,1777 @@
       "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45984/",
       "fields": [
         {
-          "name": "Дополнительные особенности",
-          "old": "Инверторный мотор|Направляющие для корзин «Easy Glide» для более легкого перемещения корзины|Авто дозирование жидкого моющего средства|Специальная зона для мытья бутылок и стаканов",
-          "new": "Инверторный мотор|Направляющие для корзин «Easy Glide»|Авто дозирование жидкого моющего средства|Специальная зона для мытья бутылок и стаканов|Автоматическое открывание двери по окончанию программы Dry Plus"
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 45985",
+      "name": "Посудомоечная машина KDI 45985",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-45985/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Узкая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60017",
+      "name": "Посудомоечная машина KDI 60017",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60017/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60110",
+      "name": "Посудомоечная машина KDI 60110",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60110/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60130",
+      "name": "Посудомоечная машина KDI 60130",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60130/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60140",
+      "name": "Посудомоечная машина KDI 60140",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60140/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60165",
+      "name": "Посудомоечная машина KDI 60165",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60165/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60175",
+      "name": "Посудомоечная машина KDI 60175",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60175/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60214",
+      "name": "Посудомоечная машина KDI 60214",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60214/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 6030",
+      "name": "Посудомоечная машина KDI 6030",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-6030/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60340",
+      "name": "Посудомоечная машина KDI 60340",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60340/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 6040",
+      "name": "Посудомоечная машина KDI 6040",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-6040/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60460 SD",
+      "name": "Посудомоечная машина KDI 60460 SD",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60460-sd/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60488",
+      "name": "Посудомоечная машина KDI 60488",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60488/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60557",
+      "name": "Посудомоечная машина KDI 60557",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60557/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60570",
+      "name": "Посудомоечная машина KDI 60570",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60570/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60575",
+      "name": "Посудомоечная машина KDI 60575",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60575/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60877",
+      "name": "Посудомоечная машина KDI 60877",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60877/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60898 I",
+      "name": "Посудомоечная машина KDI 60898 I",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60898-i/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60977",
+      "name": "Посудомоечная машина KDI 60977",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60977/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60980",
+      "name": "Посудомоечная машина KDI 60980",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60980/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60984",
+      "name": "Посудомоечная машина KDI 60984",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60984/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KDI 60985",
+      "name": "Посудомоечная машина KDI 60985",
+      "category": "Посудомоечные машины",
+      "url": "https://korting.ru/catalog/posudomoechnye-mashiny/posudomoechnaya-mashina-kdi-60985/",
+      "fields": [
+        {
+          "name": "Тип посудомоечной машины",
+          "old": "Полноразмерная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KFP 0201 Diva",
+      "name": "Кухонный комбайн KFP 0201 Diva",
+      "category": "Кухонные комбайны",
+      "url": "https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0201-diva/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Дива (Diva)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KFP 0202 Gourmet",
+      "name": "Кухонный комбайн KFP 0202 Gourmet",
+      "category": "Кухонные комбайны",
+      "url": "https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0202-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KFP 0203 W 135",
+      "name": "Кухонный комбайн KFP 0203 W 135",
+      "category": "Кухонные комбайны",
+      "url": "https://korting.ru/catalog/kukhonnye-kombayny/kukhonnyy-kombayn-kfp-0203-w-135/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "135",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KGPA 0403 W Infinity",
+      "name": "Гриль KGPA 0403 W Infinity",
+      "category": "Грили",
+      "url": "https://korting.ru/catalog/grili/gril-kgpa-0403-w-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0301 Diva",
+      "name": "Погружной блендер KHB 0301 Diva",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0301-diva/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Дива (Diva)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0302 Gourmet",
+      "name": "Погружной блендер KHB 0302 Gourmet",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0302-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0303 W 135",
+      "name": "Погружной блендер KHB 0303 W 135",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0303-w-135/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "135",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0304 Infinity",
+      "name": "Погружной блендер KHB 0304 Infinity",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0304-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0311 Polar",
+      "name": "Погружной блендер KHB 0311 Polar",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0311-polar/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Полар (Polar)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KHB 0312 Gourmet",
+      "name": "Погружной блендер KHB 0312 Gourmet",
+      "category": "Погружные блендеры",
+      "url": "https://korting.ru/catalog/pogruzhnie-blender/pogruzhnoy-blender-khb-0312-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0101 M Infinity",
+      "name": "Кухонная машина KKM 0101 M Infinity",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0101-m-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0102 MB 135",
+      "name": "Кухонная машина KKM 0102 MB 135",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0102-mb-135/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "135",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0103 Diva",
+      "name": "Кухонная машина KKM 0103 Diva",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0103-diva/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Дива (Diva)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0104 Gourmet",
+      "name": "Кухонная машина KKM 0104 Gourmet",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0104-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0105 Polar",
+      "name": "Кухонная машина KKM 0105 Polar",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0105-polar/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Полар (Polar)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KKM 0106 Gourmet",
+      "name": "Кухонная машина KKM 0106 Gourmet",
+      "category": "Кухонные машины",
+      "url": "https://korting.ru/catalog/kuhonnye-mashiny/kukhonnaya-mashina-kkm-0106-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMG 0601 Infinity",
+      "name": "Мясорубка KMG 0601 Infinity",
+      "category": "Мясорубки",
+      "url": "https://korting.ru/catalog/myasorubki/myasorubka-kmg-0601-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 1082 RC",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 1082 RC",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-rc/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
         },
         {
-          "name": "Дополнительные функции",
-          "old": "Турбо+|Экспресс мойка|Программа Гигиена|Выбор уровня подачи воды",
-          "new": "Турбо+|Экспресс мойка|Функция дополнительной сушки|Функция двузонной мойки Dual Zone"
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 1082 RI",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 1082 RI",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-ri/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 1082 RN",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 1082 RN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-1082-rn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 482 RB",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 482 RB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 482 RC",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 482 RC",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rc/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 482 RI",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 482 RI",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-ri/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 482 RN",
+      "name": "Микроволновая печь с функцией духового шкафа KMI 482 RN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-s-funktsiey-dukhovogo-shkafa-kmi-482-rn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "455",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 720 RB",
+      "name": "Микроволновая печь KMI 720 RB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-720-rb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "390",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Калабрия (Calabria)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 720 X",
+      "name": "Микроволновая печь KMI 720 X",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-720-x/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 820 GNBX",
+      "name": "Микроволновая печь KMI 820 GNBX",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-gnbx/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "386",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Спектрум (Spectrum)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 820 GSCW",
+      "name": "Микроволновая печь KMI 820 GSCW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-gscw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "386",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Спектрум (Spectrum)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 820 RB",
+      "name": "Микроволновая печь KMI 820 RB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "390",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 820 RGB",
+      "name": "Микроволновая печь KMI 820 RGB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rgb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "390",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 820 RSI",
+      "name": "Микроволновая печь KMI 820 RSI",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-820-rsi/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "390",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Прованс (Provence)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 RGB",
+      "name": "Микроволновая печь KMI 825 RGB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-rgb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Византия (Byzantium)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 RGW",
+      "name": "Микроволновая печь KMI 825 RGW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-rgw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Византия (Byzantium)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 TGB",
+      "name": "Микроволновая печь KMI 825 TGB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 TGN",
+      "name": "Микроволновая печь KMI 825 TGN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 TGW",
+      "name": "Микроволновая печь KMI 825 TGW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-tgw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 825 XN",
+      "name": "Микроволновая печь KMI 825 XN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-825-xn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 827 GB",
+      "name": "Микроволновая печь KMI 827 GB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 827 GN",
+      "name": "Микроволновая печь KMI 827 GN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 827 GW",
+      "name": "Микроволновая печь KMI 827 GW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-827-gw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 830 GBXGr",
+      "name": "Микроволновая печь KMI 830 GBXGr",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gbxgr/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Спектрум (Spectrum)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Откидная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 830 GN",
+      "name": "Микроволновая печь KMI 830 GN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Откидная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 830 GNBX",
+      "name": "Микроволновая печь KMI 830 GNBX",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gnbx/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Спектрум (Spectrum)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Откидная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 830 GW",
+      "name": "Микроволновая печь KMI 830 GW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-830-gw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Откидная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 835 TGN",
+      "name": "Микроволновая печь KMI 835 TGN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-835-tgn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "388",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Кухонный Ассортимент (Kitchen Selection)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 925 CX",
+      "name": "Микроволновая печь KMI 925 CX",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-925-cx/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "390",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 928 GN",
+      "name": "Микроволновая печь KMI 928 GN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-928-gn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 928 GW",
+      "name": "Микроволновая печь KMI 928 GW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-928-gw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMI 931 GNM",
+      "name": "Микроволновая печь KMI 931 GNM",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/mikrovolnovaya-pech-kmi-931-gnm/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "382",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Кухонный Ассортимент (Kitchen Selection)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Откидная",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 720 X",
+      "name": "Отдельностоящая микроволновая печь KMO 720 X",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-720-x/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "258",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 815 RB",
+      "name": "Отдельностоящая микроволновая печь KMO 815 RB",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rb/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "250",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Калабрия (Calabria)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 815 RN",
+      "name": "Отдельностоящая микроволновая печь KMO 815 RN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "250",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Калабрия (Calabria)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 815 RSI",
+      "name": "Отдельностоящая микроволновая печь KMO 815 RSI",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-815-rsi/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "250",
+          "new": ""
+        },
+        {
+          "name": "Коллекция",
+          "old": "Калабрия (Calabria)",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 820 GW",
+      "name": "Отдельностоящая микроволновая печь KMO 820 GW",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-820-gw/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "259",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KMO 823 XN",
+      "name": "Отдельностоящая микроволновая печь KMO 823 XN",
+      "category": "Микроволновые печи",
+      "url": "https://korting.ru/catalog/mikrovolnovye-pechi/otdelnostoyashchaya-mikrovolnovaya-pech-kmo-823-xn/",
+      "fields": [
+        {
+          "name": "Высота (мм)",
+          "old": "296",
+          "new": ""
+        },
+        {
+          "name": "Тип открывания дверцы",
+          "old": "Боковая",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFC 64977 SI GN",
+      "name": "Холодильник KNFC 64977 SI GN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-gn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFC 64977 SI GW",
+      "name": "Холодильник KNFC 64977 SI GW",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-gw/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFC 64977 SI X",
+      "name": "Холодильник KNFC 64977 SI X",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-knfc-64977-si-x/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 80307 SI GN",
+      "name": "Четырехдверный холодильник KNFF 80307 SI GN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-gn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 80307 SI GW",
+      "name": "Четырехдверный холодильник KNFF 80307 SI GW",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-gw/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 80307 SI X",
+      "name": "Четырехдверный холодильник KNFF 80307 SI X",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-80307-si-x/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 83103 SI GB",
+      "name": "Четырехдверный холодильник KNFF 83103 SI GB",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gb/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 83103 SI GN",
+      "name": "Четырехдверный холодильник KNFF 83103 SI GN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFF 83103 SI GW",
+      "name": "Четырехдверный холодильник KNFF 83103 SI GW",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knff-83103-si-gw/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 104252 SI GN",
+      "name": "Четырехдверный холодильник KNFM 104252 SI GN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 104252 SI GW",
+      "name": "Четырехдверный холодильник KNFM 104252 SI GW",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-gw/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 104252 SI X",
+      "name": "Четырехдверный холодильник KNFM 104252 SI X",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-104252-si-x/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 94899 GN",
+      "name": "Четырехдверный холодильник KNFM 94899 GN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-gn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 94899 GW",
+      "name": "Четырехдверный холодильник KNFM 94899 GW",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-gw/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KNFM 94899 XN",
+      "name": "Четырехдверный холодильник KNFM 94899 XN",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/chetyrekhdvernyy-kholodilnik-knfm-94899-xn/",
+      "fields": [
+        {
+          "name": "Установка в нишу без бокового зазора",
+          "old": "Да",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KSFI 1997",
+      "name": "Морозильная камера KSFI 1997",
+      "category": "Морозильные камеры",
+      "url": "https://korting.ru/catalog/morozilnye-kamery/morozilnaya-kamera-ksfi-1997/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Кухонный Ассортимент (Kitchen Selection)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KSI 1935",
+      "name": "Холодильник KSI 1935",
+      "category": "Холодильники",
+      "url": "https://korting.ru/catalog/kholodilniki/kholodilnik-ksi-1935/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Кухонный Ассортимент (Kitchen Selection)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KTB 0701 Infinity",
+      "name": "Настольный блендер KTB 0701 Infinity",
+      "category": "Настольные блендеры",
+      "url": "https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0701-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KTB 0702 W135",
+      "name": "Настольный блендер KTB 0702 W135",
+      "category": "Настольные блендеры",
+      "url": "https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0702-w135/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "135",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KTB 0704 Polar",
+      "name": "Настольный блендер KTB 0704 Polar",
+      "category": "Настольные блендеры",
+      "url": "https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0704-polar/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Полар (Polar)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KTB 0705 Gourmet",
+      "name": "Настольный блендер KTB 0705 Gourmet",
+      "category": "Настольные блендеры",
+      "url": "https://korting.ru/catalog/nastolnye-blender/nastolnyy-blender-ktb-0705-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0901 G",
+      "name": "Стеклянный чайник KWK 0901 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0901-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0902 G",
+      "name": "Стеклянный чайник KWK 0902 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0902-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0903 G",
+      "name": "Стеклянный чайник KWK 0903 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0903-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0904 Infinity",
+      "name": "Стальной чайник KWK 0904 Infinity",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0904-infinity/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Бесконечность (Infinity)",
+          "new": ""
+        },
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0905 Polar",
+      "name": "Стальной чайник KWK 0905 Polar",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0905-polar/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Полар (Polar)",
+          "new": ""
+        },
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0906 Gourmet",
+      "name": "Стальной чайник KWK 0906 Gourmet",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/stalnoy-chaynik-kwk-0906-gourmet/",
+      "fields": [
+        {
+          "name": "Коллекция",
+          "old": "Гурмэ (Gourmet)",
+          "new": ""
+        },
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0907 G",
+      "name": "Стеклянный чайник KWK 0907 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/steklyannyy-chaynik-kwk-0907-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0908 G",
+      "name": "Электрический чайник KWK 0908 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0908-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0909 G",
+      "name": "Электрический чайник KWK 0909 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0909-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0910 G",
+      "name": "Электрический чайник KWK 0910 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0910-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.2",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0911 G",
+      "name": "Электрический чайник KWK 0911 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0911-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.5",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0912 G",
+      "name": "Электрический чайник KWK 0912 G",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0912-g/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0913 S",
+      "name": "Электрический чайник KWK 0913 S",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0913-s/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.5",
+          "new": ""
+        }
+      ]
+    },
+    {
+      "model": "KWK 0915 S",
+      "name": "Электрический чайник KWK 0915 S",
+      "category": "Чайники",
+      "url": "https://korting.ru/catalog/chayniki/elektricheskiy-chaynik-kwk-0915-s/",
+      "fields": [
+        {
+          "name": "Объем (л)",
+          "old": "1.7",
+          "new": ""
         }
       ]
     }
   ],
-  "added": [],
+  "added": [
+    {
+      "model": "DSK 255",
+      "name": "Соединитель для стиральной и сушильной машины DSK 255",
+      "category": "Аксессуары",
+      "url": "https://korting.ru/catalog/aksessuary/soedinitel-dlya-stiralnoy-i-sushilnoy-mashiny-dsk-255/",
+      "fields": []
+    }
+  ],
   "removed": []
 }
